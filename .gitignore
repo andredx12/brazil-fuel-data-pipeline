@@ -1,0 +1,19 @@
+# dados gerados pelo pipeline (ficam no Kaggle)
+raw/
+silver/
+gold/
+dataset_publicado/
+*.csv
+*.zip
+*.parquet
+*.duckdb
+
+# python e jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# sistema
+.DS_Store
+Thumbs.db
